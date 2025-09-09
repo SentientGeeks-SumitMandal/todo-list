@@ -72,11 +72,6 @@ export default function AddTodo() {
           onChange={setTitle}
           isRequired
           width="100%"
-          UNSAFE_style={{
-            '--spectrum-textfield-border-color': '#e2e8f0',
-            '--spectrum-textfield-border-color-hover': '#6366f1',
-            '--spectrum-textfield-border-color-focus': '#6366f1'
-          }}
         />
         
         <TextArea
@@ -86,10 +81,7 @@ export default function AddTodo() {
           onChange={setDescription}
           width="100%"
           UNSAFE_style={{
-            minHeight: '80px',
-            '--spectrum-textarea-border-color': '#e2e8f0',
-            '--spectrum-textarea-border-color-hover': '#6366f1',
-            '--spectrum-textarea-border-color-focus': '#6366f1'
+            minHeight: '80px'
           }}
         />
         
