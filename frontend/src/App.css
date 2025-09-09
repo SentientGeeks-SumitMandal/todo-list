@@ -1,0 +1,127 @@
+/* Spectrum-specific customizations */
+.spectrum-Button--cta {
+  background: linear-gradient(135deg, #6366f1, #4f46e5) !important;
+  border: none !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.2s ease !important;
+}
+
+.spectrum-Button--cta:hover {
+  background: linear-gradient(135deg, #4f46e5, #3730a3) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.spectrum-Button--cta:active {
+  transform: translateY(0) !important;
+}
+
+/* Custom Spectrum theme overrides */
+.spectrum-Well {
+  transition: all 0.2s ease !important;
+}
+
+.spectrum-Well:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Status light customizations */
+.spectrum-StatusLight--positive {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  color: #10b981 !important;
+}
+
+.spectrum-StatusLight--notice {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+  color: #f59e0b !important;
+}
+
+/* Checkbox customizations */
+.spectrum-Checkbox {
+  transition: all 0.2s ease !important;
+}
+
+.spectrum-Checkbox:hover .spectrum-Checkbox-box {
+  border-color: #6366f1 !important;
+}
+
+.spectrum-Checkbox-input:checked + .spectrum-Checkbox-box {
+  background-color: #10b981 !important;
+  border-color: #10b981 !important;
+}
+
+/* Text field and textarea customizations */
+.spectrum-Textfield {
+  transition: all 0.2s ease !important;
+}
+
+.spectrum-Textfield:focus-within {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1) !important;
+}
+
+.spectrum-Textarea {
+  transition: all 0.2s ease !important;
+}
+
+.spectrum-Textarea:focus-within {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1) !important;
+}
+
+/* Progress circle customizations */
+.spectrum-ProgressCircle--small {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Responsive design for Spectrum components */
+@media (max-width: 640px) {
+  .spectrum-Well {
+    margin: 1rem !important;
+    padding: 1.5rem !important;
+  }
+  
+  .spectrum-Heading--1 {
+    font-size: 2rem !important;
+  }
+  
+  .spectrum-Flex {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.5rem !important;
+  }
+  
+  .spectrum-View {
+    width: 100% !important;
+  }
+}
+
+/* Animation classes for Spectrum components */
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
